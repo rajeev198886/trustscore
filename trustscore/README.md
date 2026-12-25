@@ -10,7 +10,7 @@ Opening `public/index.html` directly also works.
 Visitor changes (brief, shortlist, research notes) live only in that visitor's localStorage. The sign-up demo stores account details in localStorage and its session in sessionStorage; password recovery updates the local demo account without sending email. This is a visual prototype only, not production authentication or a database.
 
 ## Deploy
-Static host: publish `public/`. Node host: start command `npm start`. Then open the URL in an incognito window: you should see the default brief, an empty shortlist and a read-only admin console.
+Netlify: connect the repository; `netlify.toml` at the repository root publishes `trustscore/public` and serves the API from `netlify/functions/api.mts`. No build command is needed. Other static hosts: publish `public/` (without the API). Node host: start command `npm start`. Then open the URL in an incognito window: you should see the default brief, an empty shortlist and a read-only admin console.
 To change shared research or candidates, edit `app.js` / `score.js` and redeploy.
 
 ## Differences from the full specification
